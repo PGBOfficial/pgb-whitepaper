@@ -2,38 +2,57 @@
 
 **English | [فارسی](README_FA.md)**
 
+**Whitepaper — Public Testnet Edition**
+
 ## 1. Introduction
 
 **Persian Gulf Blockchain (PGB)** is an independent Layer 1 blockchain developed using **Polkadot SDK and Substrate**.
 
-PGB is designed to provide an independent, secure, and extensible blockchain infrastructure for the creation and transfer of digital assets, tokenization, smart contracts, and real-world blockchain applications.
+PGB is designed to provide independent, secure, scalable, and extensible blockchain infrastructure for digital assets, tokenization, smart contracts, and real-world blockchain applications.
 
 The network provides infrastructure for developers, businesses, organizations, and communities to build blockchain-based applications and digital services on an independent network.
 
 ## 2. Vision
 
-The vision of PGB is to build infrastructure that connects blockchain technology with real-world economic, organizational, cultural, and social activities.
+The vision of PGB is to connect blockchain technology with real-world economic, industrial, organizational, cultural, and social activities.
 
 PGB originated in Iran while maintaining an open approach toward international participation by developers, validators, businesses, and organizations.
 
-The long-term objective is to develop an independent and extensible ecosystem around the PGB network and its real-world applications.
+The long-term objective is to develop an independent and sustainable blockchain ecosystem without dependence on another blockchain for its core consensus and finality.
 
 ## 3. Network Architecture
 
-PGB is an independent **Layer 1** network built on the Polkadot SDK.
+PGB is an independent Layer 1 network built on the Polkadot SDK.
 
 The network architecture includes:
 
 - BABE block production
 - GRANDPA finality
-- Proof-of-Stake consensus
-- Validator staking
+- Proof-of-Stake mechanisms
+- Validator staking and nomination
 - WASM-based smart contracts
-- Asset and token infrastructure
+- Fungible digital assets
+- NFTs and digital ownership
 - On-chain governance
 - Treasury
+- Runtime upgrade infrastructure
 - RPC and Explorer infrastructure
 - Independent validator ecosystem
+
+### Network Specifications
+
+| Parameter | Value |
+|---|---|
+| Network | Persian Gulf Blockchain |
+| Architecture | Independent Layer 1 |
+| Native Token | PGC |
+| Token Decimals | 18 |
+| SS58 Prefix | 42 |
+| Block Production | BABE |
+| Finality | GRANDPA |
+| Target Block Time | Approximately 3 seconds |
+| Smart Contract Environment | WASM |
+| Current Development Stage | Public Testnet |
 
 PGB is designed to remain extensible and upgradeable as the network evolves.
 
@@ -44,18 +63,22 @@ PGB is designed to remain extensible and upgradeable as the network evolves.
 PGC is designed to support network functions including:
 
 - Transaction fees
-- Staking
+- Staking and nomination
 - Validator participation
 - Governance-related activities
+- Digital asset operations
+- Smart contract execution
 - Interaction with applications and services across the PGB ecosystem
 
-Final Tokenomics, token allocation, and network economic policies will be published in the official versions of the PGB Whitepaper.
+The initial supply defined for the network is 1,000,000,000 PGC.
+
+Final token allocation, circulating supply policies, inflation parameters, and Mainnet economic policies will be published following further evaluation.
+
+Testnet PGC is provided exclusively for testing and has no monetary value.
 
 ## 5. Network Use Cases
 
 PGB is designed as a general-purpose Layer 1 infrastructure capable of supporting different blockchain applications.
-
-Primary areas of focus include:
 
 ### Sports and Culture
 
@@ -63,41 +86,75 @@ Primary areas of focus include:
 - Fan participation and voting
 - NFTs and digital collectibles
 - Blockchain-based ticketing
+- Digital membership
 - Digital ownership
 
 ### Industry and Business
 
 - Real-world asset tokenization
-- Product traceability
+- Product and supply chain traceability
 - Verifiable digital records
 - Digital asset management
 - Enterprise blockchain solutions
 
+### Gaming and Digital Communities
+
+- Blockchain-based gaming
+- In-game digital assets
+- Digital collectibles
+- Community tokens
+- Airdrops and reward programs
+
 ### Application Development
 
-Developers can use PGB infrastructure to build applications, smart contracts, digital assets, and blockchain-based services.
+Developers can use PGB infrastructure to build decentralized applications, WASM-based smart contracts, digital assets, NFTs, and blockchain-based services.
+
+These use cases represent the network's development direction and are subject to technical implementation, testing, and adoption.
 
 ## 6. Staking and Validators
 
-Network security and block production in PGB rely on validator participation and staking mechanisms.
+Network security, block production, and finality rely on validator participation and staking mechanisms.
 
-Validators contribute to network security, block production, and the continued operation of the network.
+Validators contribute to network security, block production, transaction verification, and continued network operation.
 
 PGC can be used for staking and participation in the network's validation structure.
 
-Final policies regarding Validator Bond requirements, rewards, commissions, slashing, and validator participation will be determined after evaluating network performance and the results of the Public Testnet.
+### Current Public Testnet Validator Policy
+
+| Parameter | Value |
+|---|---:|
+| Validator Bond | 100,000 PGC |
+| Operational Balance | 100 PGC |
+| Total Approved Allocation | 100,100 PGC |
+| Required Session Keys | 6 |
+
+External validators may apply to participate in the Public Testnet.
+
+Validator activation remains subject to the current network rules and validator selection mechanisms.
+
+Final policies regarding Bond requirements, rewards, commissions, slashing, and validator participation will be determined following evaluation of the Public Testnet.
+
+[Official Validator Documentation](https://github.com/PGBOfficial/PGB-Docs/tree/main/validator)
 
 ## 7. Network Governance
 
-PGB includes **on-chain governance** infrastructure.
+PGB includes on-chain governance infrastructure designed to support the progressive management and development of the network.
 
-The purpose of network governance is to provide mechanisms for the progressive management and development of the network and participation in network-related decision-making.
+Governance-related mechanisms include:
 
-The final governance structure and policies will be developed and published as the network evolves.
+- Network proposals
+- Voting
+- Runtime upgrades
+- Treasury management
+- Network parameter adjustments
+
+The governance structure will evolve progressively based on network development, security requirements, and community participation.
+
+Final governance policies will be published before Mainnet.
 
 ## 8. Network Economy
 
-The PGB network economy includes components such as:
+The PGB network economy includes:
 
 - Transaction fees
 - Staking rewards
@@ -105,22 +162,141 @@ The PGB network economy includes components such as:
 - Treasury
 - Token supply
 - Inflation
-- Other network economic mechanisms
+- Asset-related fees
+- Smart contract execution fees
 
-Economic parameters will be evaluated throughout the testing phases to establish a sustainable model based on actual network performance, security, economic stability, and participation by users and validators.
+During the Public Testnet, economic mechanisms will be evaluated under real network conditions.
 
-## 9. Development Direction
+The evaluation will include transaction costs, reward distribution, staking participation, validator sustainability, Treasury activity, and network performance.
 
-PGB development follows a phased approach that includes network development and testing, expansion of the validator ecosystem, development of required tools and infrastructure, developer participation, and the creation of real-world applications on the network.
+The objective is to establish a sustainable economic model based on actual network data rather than theoretical assumptions alone.
 
-Detailed Roadmap and development phases will be presented in the official PGB Whitepaper.
+Current Testnet economic parameters are experimental and do not represent final Mainnet Tokenomics.
 
-## 10. Official Whitepaper
+## 9. Network Security
 
-This repository serves as the official source for the publication of **Persian Gulf Blockchain (PGB) Whitepapers**.
+PGB uses established cryptographic and consensus technologies provided through the Polkadot SDK.
 
-Complete Whitepaper releases will include detailed information about the network architecture, technical design, Tokenomics, network economy, governance, staking, validator policies, use cases, and project Roadmap.
+Network security development focuses on:
 
-Parameters and policies that require evaluation under real network conditions will be finalized after completion of the Public Testnet and analysis of network data, testing results, and participant feedback.
+- Consensus and finality
+- Validator infrastructure security
+- Session key protection
+- Staking and offence mechanisms
+- Runtime security
+- Transaction verification
+- Software dependency security
+- Network performance and stress testing
 
-**Following the completion of the PGB Public Testnet, the final network policies and parameters will be established based on the technical, security, and economic results obtained during testing and will be published in the official PGB Whitepaper.**
+Security assessments and technical testing will continue throughout the Public Testnet.
+
+Users should use dedicated Testnet accounts and must not use recovery phrases associated with real financial assets.
+
+## 10. PGB Ecosystem Infrastructure
+
+The PGB ecosystem includes the following infrastructure:
+
+### PGB Node
+
+The official node software used to connect to the network and operate validator or non-validator nodes.
+
+### PGB Explorer
+
+The official web interface for exploring blocks, transactions, accounts, assets, staking, governance, and other available network functions.
+
+### PGB Signer
+
+The official browser extension for account management and transaction signing on the PGB Public Testnet.
+
+### PGB RPC
+
+The public network interface for applications, developers, and ecosystem tools.
+
+### PGB Documentation
+
+Official technical documentation for users, developers, and validator operators.
+
+## 11. Development Roadmap
+
+PGB development follows a phased approach.
+
+### Phase 1 — Core Network Development
+
+- Independent Layer 1 infrastructure
+- Runtime development
+- Consensus configuration
+- Initial validator infrastructure
+- Internal network testing
+
+### Phase 2 — Public Testnet
+
+- External validator participation
+- Public RPC and Explorer access
+- PGB Signer availability
+- Technical documentation
+- Network stress testing
+- Staking and economic evaluation
+- Security assessments
+- Developer and community participation
+
+### Phase 3 — Ecosystem Development
+
+- Dedicated PGB Wallet development
+- Further Explorer development
+- Developer tools and documentation
+- Sports and cultural applications
+- Gaming applications
+- Digital asset and tokenization solutions
+- Business and industrial integrations
+
+### Phase 4 — Mainnet Preparation
+
+- Final Runtime configuration
+- Security audits
+- Final Tokenomics
+- Validator and governance policies
+- Infrastructure expansion
+- Mainnet readiness evaluation
+
+Progression between development phases depends on technical readiness, security assessments, network performance, and Public Testnet results.
+
+## 12. Project Development and Independence
+
+Persian Gulf Blockchain is developed by **Mehrazan Data Gostar Yazd (MDYCO)**.
+
+PGB is an independent blockchain project with its own network infrastructure, native asset, validator ecosystem, and development direction.
+
+The project welcomes international technical participation, collaboration, and ecosystem development.
+
+The use of Polkadot SDK does not imply official affiliation with or endorsement by the Polkadot network.
+
+## 13. Official Whitepaper Policy
+
+This repository serves as the official source for the publication of Persian Gulf Blockchain Whitepapers.
+
+This Public Testnet Edition presents the network architecture, development direction, intended applications, and current Testnet participation policies.
+
+Following completion of the Public Testnet, the collected technical, security, economic, and operational data will be evaluated.
+
+Based on these results, PGB will establish and publish its final network policies, Tokenomics, staking parameters, governance structure, validator requirements, and Mainnet economic model.
+
+## 14. Official Resources
+
+- [Official Website](https://persiangulfchain.com)
+- [PGB Explorer](https://explorer.persiangulfchain.com)
+- [PGB GitHub Organization](https://github.com/PGBOfficial)
+- [Network Repository](https://github.com/PGBOfficial/persian-gulf-blockchain)
+- [PGB Signer](https://github.com/PGBOfficial/pgb-signer)
+- [PGB Explorer Source Code](https://github.com/PGBOfficial/pgb-explorer)
+- [Technical Documentation](https://github.com/PGBOfficial/PGB-Docs)
+- [Ownership and Team](https://github.com/PGBOfficial/Ownership-and-team)
+
+**Official RPC Endpoint:**
+
+wss://rpc.persiangulfchain.com
+
+---
+
+**Persian Gulf Blockchain | PGB**
+
+**Whitepaper — Public Testnet Edition**
